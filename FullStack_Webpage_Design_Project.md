@@ -1,5 +1,4 @@
-# mit_SS24
-
+# Full Stack Web Desing
 ## Project Description
 
 ### Objective
